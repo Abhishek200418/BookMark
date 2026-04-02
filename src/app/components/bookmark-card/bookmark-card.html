@@ -1,0 +1,47 @@
+<div class="container mt-5">
+
+  <!-- Search Box -->
+  <div class="row justify-content-center mb-4">
+    <div class="col-md-6">
+      <input
+        type="text"
+        class="form-control form-control-lg shadow-sm"
+        placeholder="🔍 Search by title, description or category..."
+        [(ngModel)]="search"
+      />
+    </div>
+  </div>
+
+  <!-- Bookmark List -->
+  <div class="row">
+
+    <div class="col-md-4 mb-4" *ngFor="let bookmark of filterdata()">
+
+      <div class="card shadow-sm h-100">
+
+        <div class="card-body">
+
+          <h5 class="card-title text-primary">
+            {{ bookmark.title }}
+          </h5>
+
+          <h6 class="card-subtitle mb-2 text-muted">
+            {{ bookmark.category }}
+          </h6>
+
+          <p class="card-text">
+            {{ bookmark.description }}
+          </p>
+          <a class="card-text">
+            {{ bookmark.url }}
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,68 @@
+<div class="container mt-5">
+
+  <!-- Weather Section -->
+  <div *ngIf="Weather" class="row justify-content-center mb-5">
+
+    <div class="col-md-4">
+
+      <div class="card shadow text-center p-4">
+
+        <h4 class="mb-3 text-primary">Weather Information</h4>
+
+        <p class="fs-5">
+          🌡 <strong>Temperature:</strong>
+          <span class="text-danger">
+            {{ Weather.current_weather.temperature }} °C
+          </span>
+        </p>
+
+        <p class="fs-5">
+          💨 <strong>Wind Speed:</strong>
+          <span class="text-success">
+            {{ Weather.current_weather.windspeed }} km/h
+          </span>
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- Bookmark Services Section -->
+  <h3 class="text-center mb-4 text-primary">Bookmark Services</h3>
+
+  <div class="row text-center">
+
+    <div class="col-md-3 mb-3">
+      <div class="card shadow p-3 h-100">
+        <h5 class="text-success">Add Bookmark</h5>
+        <p>Add new bookmarks with title, URL, category and description.</p>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card shadow p-3 h-100">
+        <h5 class="text-warning">Edit Bookmark</h5>
+        <p>Update bookmark details anytime using the edit feature.</p>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card shadow p-3 h-100">
+        <h5 class="text-danger">Delete Bookmark</h5>
+        <p>Remove unwanted bookmarks quickly with one click.</p>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-3">
+      <div class="card shadow p-3 h-100">
+        <h5 class="text-info">Search Bookmark</h5>
+        <p>Find bookmarks quickly by title, category, or description.</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,73 @@
+<div class="container mt-5">
+
+<h3 class="text-center mb-4 text-primary">Bookmark List</h3>
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover shadow">
+
+<thead class="table-dark">
+<tr>
+<th>Title</th>
+<th>URL</th>
+<th>Category</th>
+<th>Description</th>
+<th>Actions</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr *ngFor="let bookmark of Bookmarks">
+
+<td>{{bookmark.title}}</td>
+
+<td>
+<a [href]="bookmark.url" target="_blank">
+{{bookmark.url}}
+</a>
+</td>
+
+<td>
+<span class="badge bg-info">
+{{bookmark.category}}
+</span>
+</td>
+
+<td>{{bookmark.description}}</td>
+
+<td>
+
+<button 
+class="btn btn-danger btn-sm me-2"
+(click)="deletedetails(bookmark.id!)">
+Delete
+</button>
+
+<button 
+class="btn btn-warning btn-sm"
+(click)="updatedetails(bookmark)">
+Edit
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="text-center mt-4">
+
+<button  
+class="btn btn-primary px-4"
+(click)="Download()">
+⬇ Download Data
+</button>
+
+</div>
+
+</div>
